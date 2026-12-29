@@ -144,7 +144,7 @@ const descriptions = {
     "Your application was declined. Staff can reopen it if corrections are needed.",
   REOPENED:
     "Staff have reopened your application. Revise it below and accept the current rules to resubmit.",
-  JOINED: "Welcome to Olympus Mytikas. Your membership is confirmed.",
+  JOINED: "Welcome to Mytikas. Your membership is confirmed.",
 };
 export function applicationView(data) {
   const { application: a, submissions, events } = data,

@@ -1,6 +1,6 @@
 <img width="1280" height="640" alt="mytikas" src="https://github.com/user-attachments/assets/b2d134da-09d1-4997-a14b-804107803fc5" />
 
-# Olympus Mytikas guild website
+# Mytikas guild website
 
 This repository publishes the guild chronicle and landing page at [mytikas.monster](https://mytikas.monster/). Updates to `main` deploy to GitHub Pages after the required checks pass.
 
@@ -10,7 +10,7 @@ For development of guild accounts, applications, and raid rosters, use [Mytikas-
 
 See the [illustrated user manual](docs/USER-MANUAL.md) for applicant, staff, and demo walkthroughs.
 
-A self-contained Olympus Mytikas recruitment prototype: Node.js 24, TypeScript, Express 5, plain browser JavaScript, and PostgreSQL 18. The summit artwork, crest, styling, and complete chronicle were copied from the neighboring `olympus-mytikas/site` frontend. There is no runtime dependency on that repository.
+A self-contained Mytikas recruitment prototype: Node.js 24, TypeScript, Express 5, plain browser JavaScript, and PostgreSQL 18. The original chronicle is preserved from the neighboring `olympus-mytikas/site` frontend. The First Light artwork and crest are local to this site. There is no runtime dependency on that repository.
 
 ## Current rollout state — 9 November 2026
 
